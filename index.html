@@ -101,7 +101,7 @@ body.menu-open{overflow:hidden}
 .page.on{display:block;animation:pg .6s var(--e)}
 .page.flush{padding-bottom:0}
 @keyframes pg{from{opacity:0}to{opacity:1}}
-.lead{padding:0 var(--pad);font:400 18px/20px var(--serif);max-width:calc(1362px + 2*var(--pad))}
+.lead{padding:0 var(--pad);font:400 18px/20px var(--serif)}
 .lead.xl{font-size:22px;line-height:24px}
 .lbl{padding:0 var(--pad);font:400 12px/11px var(--sans);text-transform:uppercase}
 .lbl.s{font-size:10px;line-height:14px}
@@ -146,6 +146,27 @@ body.menu-open{overflow:hidden}
 }
 </style>
 
+<style>
+/* homepage: photo first, then the paragraph; first caption removed and numbering shifted.
+   Always on mobile; on desktop only when <html class="flip"> */
+.cap .n b{font-weight:inherit}
+.cap .n .nm{display:none}
+html.flip .cap .n .nd{display:none}
+html.flip .cap .n .nm{display:inline}
+html.flip #p-home.on{display:flex;flex-direction:column}
+html.flip #p-home>*{order:3}
+html.flip #p-home>.hero{order:1;margin-top:0}
+html.flip #p-home>.hero .cap{display:none}
+html.flip #p-home>.lead{order:2;margin-top:60px}
+@media (max-width:767px){
+  .cap .n .nd{display:none}.cap .n .nm{display:inline}
+  #p-home.on{display:flex;flex-direction:column}
+  #p-home>*{order:3}
+  #p-home>.hero{order:1;margin-top:0}
+  #p-home>.hero .cap{display:none}
+  #p-home>.lead{order:2;margin-top:40px}
+}
+</style>
 <main>
 <!-- ============ HOME ============ -->
 <section class="page" id="p-home">
@@ -154,19 +175,19 @@ body.menu-open{overflow:hidden}
     <span lang="en">Cava Paradiso is a venue for events and culture on the edge of Matera, surrounded by imposing tuff walls and monumental sculptures. It is an unexpected place where every event takes place within a work of art. It originated from the “La Palomba” Sculpture Park, the open-air museum that artist Antonio Paradiso created in 2001 from an ancient quarry overlooking the Gravina Canyon. Across these six hectares, human labour, time, and art have shaped the landscape: the marks of quarrying still run along the rock, and Paradiso’s works coexist with those of other artists. Today, the park hosts events, exhibitions, concerts, and cultural projects, carrying forward its original vision: a place that continues to transform over time.</span>
   </p>
 
-  <figure class="full mt60">
+  <figure class="full mt60 hero">
     <div class="ph"><img src="img/home-01-cava.jpg" srcset="img/home-01-cava-m.jpg 1200w, img/home-01-cava.jpg 2048w" sizes="(max-width:767px) 231vw, 153vw" alt="Le pareti di tufo della cava sotto il cielo" fetchpriority="high"></div>
     <figcaption class="cap"><span class="n">01</span><span class="t">Cava Paradiso</span></figcaption>
   </figure>
 
   <figure class="half mt140">
     <div class="ph"><img style="--op:71% 50%;--opm:64% 50%" src="img/home-02-plagio.jpg" srcset="img/home-02-plagio-m.jpg 1200w, img/home-02-plagio.jpg 2048w" sizes="(max-width:767px) 231vw, 153vw" alt="Plagio, scultura in pietra di Trani" loading="lazy"></div>
-    <figcaption class="cap"><span class="n">02</span><span class="t">Plagio 2001 <i lang="it">Pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
+    <figcaption class="cap"><span class="n"><b class="nd">02</b><b class="nm">01</b></span><span class="t">Plagio 2001 <i lang="it">Pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
   </figure>
 
   <figure class="full mt140">
     <div class="ph"><img style="--op:50% 58%" src="img/home-03-volo.jpg" srcset="img/home-03-volo-m.jpg 1200w, img/home-03-volo.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Volo, scultura in pietra di Trani" loading="lazy"></div>
-    <figcaption class="cap"><span class="n">03</span><span class="t">Volo 1998 <i lang="it">pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
+    <figcaption class="cap"><span class="n"><b class="nd">03</b><b class="nm">02</b></span><span class="t">Volo 1998 <i lang="it">pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
   </figure>
 
   <figure class="mt140">
@@ -176,7 +197,7 @@ body.menu-open{overflow:hidden}
       <div class="ph mo4"><img src="img/film-03.jpg" alt="Diapositiva d’archivio" loading="lazy"></div>
       <div class="ph mo3"><img src="img/film-04.jpg" alt="Provino a contatto d’archivio" loading="lazy"></div>
     </div>
-    <figcaption class="cap sl"><span class="n">04</span><span class="t"><span lang="it">Diapositive</span><span lang="en">Slides</span></span></figcaption>
+    <figcaption class="cap sl"><span class="n"><b class="nd">04</b><b class="nm">03</b></span><span class="t"><span lang="it">Diapositive</span><span lang="en">Slides</span></span></figcaption>
   </figure>
 
   <figure class="mt161">
@@ -184,12 +205,12 @@ body.menu-open{overflow:hidden}
       <div class="half mo1"><div class="ph"><img src="img/home-05b.jpg" srcset="img/home-05b-m.jpg 1200w, img/home-05b.jpg 1430w" sizes="(max-width:767px) 116vw, 100vw" alt="Parete della cava coperta d’edera" loading="lazy"></div></div>
       <div class="half mo2"><div class="ph"><img src="img/home-05a.jpg" srcset="img/home-05a-m.jpg 1200w, img/home-05a.jpg 1430w" sizes="(max-width:767px) 116vw, 100vw" alt="Scultura in pietra su basamento" loading="lazy"></div></div>
     </div>
-    <figcaption class="cap"><span class="n">05</span><span class="t">Mappa Stellare 1989 <i lang="it">Pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
+    <figcaption class="cap"><span class="n"><b class="nd">05</b><b class="nm">04</b></span><span class="t">Mappa Stellare 1989 <i lang="it">Pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
   </figure>
 
   <figure class="full mt140">
     <div class="ph"><img style="--op:50% 72%" src="img/home-06-volo-corten.jpg" srcset="img/home-06-volo-corten-m.jpg 1200w, img/home-06-volo-corten.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Scultura in acciaio corten contro le pareti della cava" loading="lazy"></div>
-    <figcaption class="cap"><span class="n">06</span><span class="t">Graffito Volo 1997 <i lang="it">Pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
+    <figcaption class="cap"><span class="n"><b class="nd">06</b><b class="nm">05</b></span><span class="t">Graffito Volo 1997 <i lang="it">Pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
   </figure>
 
   <figure class="mt140">
@@ -199,12 +220,12 @@ body.menu-open{overflow:hidden}
       <div class="ph mo4"><img src="img/film-07.jpg" alt="Provino a contatto d’archivio" loading="lazy"></div>
       <div class="ph mo3"><img src="img/film-08.jpg" alt="Diapositiva d’archivio" loading="lazy"></div>
     </div>
-    <figcaption class="cap sr"><span class="n">07</span><span class="t"><span lang="it">Diapositive</span><span lang="en">Slides</span></span></figcaption>
+    <figcaption class="cap sr"><span class="n"><b class="nd">07</b><b class="nm">06</b></span><span class="t"><span lang="it">Diapositive</span><span lang="en">Slides</span></span></figcaption>
   </figure>
 
   <figure class="full mt140">
     <div class="ph"><img src="img/home-08.jpg" srcset="img/home-08-m.jpg 1200w, img/home-08.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Mausoleo a Icaro, scultura con un’automobile incastonata nella pietra" loading="lazy"></div>
-    <figcaption class="cap"><span class="n">08</span><span class="t">Mausoleo a Icaro <i lang="it">Pietra di Trani e Volkswagen</i><i lang="en">Trani stone and Volkswagen</i></span></figcaption>
+    <figcaption class="cap"><span class="n"><b class="nd">08</b><b class="nm">07</b></span><span class="t">Mausoleo a Icaro <i lang="it">Pietra di Trani e Volkswagen</i><i lang="en">Trani stone and Volkswagen</i></span></figcaption>
   </figure>
 </section>
 
@@ -398,12 +419,12 @@ body.menu-open{overflow:hidden}
 
 <!-- ============ FOOTER ============ -->
 <style>
-.ft{border-top:1px solid #d9d9d9;padding:41px var(--pad) 40px}
+.ft{border-top:1px solid #d9d9d9;padding:41px var(--pad) 20px}
 .ft .wm{display:block;color:#000}
 .ft .wm svg{display:block;width:100%;height:auto;aspect-ratio:5440/552}
 .ft .bt{display:flex;justify-content:space-between;gap:16px;margin-top:40px;font:300 12px/14px var(--sans)}
 .ft .bt a:hover{opacity:.55}
-@media (max-width:767px){.ft{padding:18px 16px 26px}.ft .bt{margin-top:8px;font-size:10px;line-height:12px}}
+@media (max-width:767px){.ft{padding:18px 16px 20px}.ft .bt{margin-top:12px;font-size:10px;line-height:12px}}
 </style>
 <footer class="ft" id="ft">
   <a class="wm" href="#home" aria-label="Cava Paradiso"><svg><use href="#wm"/></svg></a>
@@ -430,6 +451,27 @@ body.menu-open{overflow:hidden}
   </svg>
 </div>
 
+<style>
+/* mobile spacing from the Figma (text <-> image 40px, between blocks 80px) */
+@media (max-width:767px){
+  .page{padding-bottom:80px}
+  .page.flush{padding-bottom:0}
+  #p-origini .or-g1{margin-top:40px}
+  #p-servizi .wide{margin-top:40px}
+  #p-servizi .acc{margin-top:80px}
+  #p-servizi .stack2{margin-top:80px}
+  #p-servizi .stack2>*+*{margin-top:6px}
+  #p-servizi .lbl.mt140{margin-top:80px}
+  #p-servizi .rows.evgap{margin-top:80px}
+  #p-contatti .ct{gap:40px}
+  #p-contatti .ctimg{margin-top:40px}
+  /* homepage: 20px under the header, photo, 40, text, 40, then 80 between blocks */
+  #p-home{padding-top:60px}
+  #p-home>.lead{margin-top:40px}
+  #p-home>.hero.hero{margin-top:0}
+  #p-home>.hero+*{margin-top:40px}
+}
+</style>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
