@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" class="flip">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -158,6 +158,8 @@ html.flip #p-home>*{order:3}
 html.flip #p-home>.hero{order:1;margin-top:0}
 html.flip #p-home>.hero .cap{display:none}
 html.flip #p-home>.lead{order:2;margin-top:60px}
+html.flip #p-home{padding-top:130px}
+html.flip #p-home>.hero+*{margin-top:60px}
 @media (max-width:767px){
   .cap .n .nd{display:none}.cap .n .nm{display:inline}
   #p-home.on{display:flex;flex-direction:column}
@@ -210,7 +212,7 @@ html.flip #p-home>.lead{order:2;margin-top:60px}
 
   <figure class="full mt140">
     <div class="ph"><img style="--op:50% 72%" src="img/home-06-volo-corten.jpg" srcset="img/home-06-volo-corten-m.jpg 1200w, img/home-06-volo-corten.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Scultura in acciaio corten contro le pareti della cava" loading="lazy"></div>
-    <figcaption class="cap"><span class="n"><b class="nd">06</b><b class="nm">05</b></span><span class="t">Graffito Volo 1997 <i lang="it">Pietra di Trani</i><i lang="en">Trani stone</i></span></figcaption>
+    <figcaption class="cap"><span class="n"><b class="nd">06</b><b class="nm">05</b></span><span class="t">Volo <i lang="it">Acciaio Corten</i><i lang="en">Corten steel</i></span></figcaption>
   </figure>
 
   <figure class="mt140">
@@ -224,8 +226,16 @@ html.flip #p-home>.lead{order:2;margin-top:60px}
   </figure>
 
   <figure class="full mt140">
-    <div class="ph"><img src="img/home-08.jpg" srcset="img/home-08-m.jpg 1200w, img/home-08.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Mausoleo a Icaro, scultura con un’automobile incastonata nella pietra" loading="lazy"></div>
-    <figcaption class="cap"><span class="n"><b class="nd">08</b><b class="nm">07</b></span><span class="t">Mausoleo a Icaro <i lang="it">Pietra di Trani e Volkswagen</i><i lang="en">Trani stone and Volkswagen</i></span></figcaption>
+    <div class="ph"><img src="img/home-08.jpg" srcset="img/home-08-m.jpg 1200w, img/home-08.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Mausoleo ad Icaro, scultura con un’automobile incastonata nella pietra" loading="lazy"></div>
+    <figcaption class="cap"><span class="n"><b class="nd">08</b><b class="nm">07</b></span><span class="t">Mausoleo ad Icaro 2000 <i lang="it">Pietra di Trani e Maggiolino Volkswagen</i><i lang="en">Trani stone and Volkswagen Beetle</i></span></figcaption>
+  </figure>
+
+  <figure class="mt140">
+    <div class="pair">
+      <div class="half"><div class="ph"><img style="--opm:28% 50%" src="img/home-09a.jpg" srcset="img/home-09a-m.jpg 1200w, img/home-09a.jpg 2048w" sizes="(max-width:767px) 231vw, 153vw" alt="Ultima Cena Globalizzata, travi d’acciaio delle Torri Gemelle davanti alla parete di tufo" loading="lazy"></div></div>
+      <div class="half"><div class="ph"><img style="--op:50% 100%" src="img/home-09b.jpg" srcset="img/home-09b-m.jpg 1200w, img/home-09b.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Ultima Cena Globalizzata vista dall’alto" loading="lazy"></div></div>
+    </div>
+    <figcaption class="cap brk"><span class="n"><b class="nd">09</b><b class="nm">08</b></span><span class="t">Ultima Cena Globalizzata 2011 <i lang="it">Acciaio Corten e resti delle Torri Gemelle</i><i lang="en">Corten steel and remains of the Twin Towers</i></span></figcaption>
   </figure>
 </section>
 
@@ -343,6 +353,7 @@ html.flip #p-home>.lead{order:2;margin-top:60px}
 .row.lv{z-index:9}
 .row .m{display:block}
 .row .yr{text-align:right;padding-left:16px}
+.row .cv{display:none}
 @media (max-width:767px),(hover:none){
   .row{column-gap:8px}
   .thw{position:static;grid-column:1/-1;width:100%;height:auto;display:grid;grid-template-rows:0fr;transition:grid-template-rows .8s cubic-bezier(.16,1,.3,1),margin .8s cubic-bezier(.16,1,.3,1)}
@@ -352,9 +363,12 @@ html.flip #p-home>.lead{order:2;margin-top:60px}
   .row.act .thw{grid-template-rows:1fr;margin-top:14px}
   .row.act .th{opacity:1;transform:scale(1);clip-path:inset(0)}
   .row.act .th img{transform:scale(1)}
+  .row .cv{display:flex;align-items:center;justify-content:flex-end;height:18px;padding-left:8px}
+  .row .cv svg{width:6px;height:10px;transition:transform .5s var(--e)}
+  .row.act .cv svg{transform:rotate(90deg)}
   .tw{display:none}
 }
-@media (max-width:767px){.row{grid-template-columns:38px minmax(0,1fr) minmax(0,1fr) auto}.rows.ev .row{grid-template-columns:38px minmax(0,1fr)}}
+@media (max-width:767px){.cap.brk .t i{display:block}.row{grid-template-columns:38px minmax(0,1fr) minmax(0,1fr) 44px 14px}.row .m{text-align:right}.rows.ev .row{grid-template-columns:38px minmax(0,1fr)}}
 .ar-lbl1{margin-top:70px}.ar-lbl2{margin-top:120px}
 .gal{display:flex;gap:2px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:0;scrollbar-width:none;margin-top:60px;user-select:none}
 .gal::-webkit-scrollbar{display:none}
@@ -436,11 +450,11 @@ html.flip #p-home>.lead{order:2;margin-top:60px}
 
 <!-- ============ LOGHINO (fixed, stops before the footer) ============ -->
 <style>
-.bird{position:fixed;right:42px;bottom:48px;width:85px;height:68px;z-index:30;will-change:transform;pointer-events:none}
+.bird{position:fixed;right:42px;bottom:48px;width:85px;height:68px;z-index:30;will-change:transform;display:block;cursor:pointer}
 .bird svg{display:block;width:100%;height:100%;overflow:visible}
 @media (max-width:767px){.bird{right:17px;bottom:24px;width:66px;height:53px}}
 </style>
-<div class="bird" aria-hidden="true">
+<a class="bird" href="#home" aria-label="Cava Paradiso — home">
   <svg viewBox="0 0 551.26 439.66">
     <defs>
       <path id="bp" d="M361.07.27c21.52-2.78,29.7,16.52,32.12,34.35,2.76,20.39,3.62,40.33,13.63,59.35,7.23,13.73,36.49,25.84,50.17,33.82,6.9,4.03,23.92,13.25,28.82,18.18,9.03,9.08,24.11,29.31,29,40.99,15.61,37.34,22.5,81.7,28.35,121.61,4.73,32.3,11.73,75.54,5.91,107.54-2.73,15.03-15.78,29.18-31.81,21.31-8.43-4.14-29.07-28.7-35.91-37.08-28.88-35.42-46.04-79.95-92.05-96.91-17.84-6.58-33.54-10.29-46.39,6.56-25.52,33.46-38.2,96.39-80.6,113.36-5.47,2.19-14.35,5.48-20.01,4.04-2.4-.61-17.5-8.89-20.29-10.7-13.12-8.51-22.03-28.17-23.56-43.43-2.32-23.1,14.42-59.37,21.14-82.58,3.67-12.67,11.26-31.67,5.46-43.98-9.74-20.67-38.4-24.71-59.19-25.8-37.89-1.99-66.72,9.4-102.33,15.74-19.98,3.56-56.72,6.5-62.08-20.33-14.34-71.76,82.02-108.53,131.55-137.15,10.75-6.21,20.96-14.62,32.34-19.65,16.28-7.2,49.02-16.49,66.47-15.5,26.02,1.47,42.52,5.49,66.86-8.16,17.32-9.71,43.02-33.07,62.41-35.57Z"/>
@@ -449,7 +463,7 @@ html.flip #p-home>.lead{order:2;margin-top:60px}
     <use href="#bp" fill="#161616"/>
     <use href="#bp" filter="url(#grain)" opacity=".28"/>
   </svg>
-</div>
+</a>
 
 <style>
 /* mobile spacing from the Figma (text <-> image 40px, between blocks 80px) */
@@ -480,45 +494,60 @@ const pad=n=>String(n).padStart(2,'0');
 const bi=(it,en)=>`<span lang="it">${esc(it)}</span><span lang="en">${esc(en)}</span>`;
 
 /* ---------- data ---------- */
-/* anni dalla mappa del Parco Scultura La Palomba; '' = da confermare */
-const YEARS=['1998','2000','1990','1989','2001','1981','1992','','','','','','1998','','1990','','','',''];
-const TRANI=['Pietra di Trani','Trani stone'],CORTEN=['Acciaio corten','Corten steel'];
+/* archivio: dati dal file archivio_cava.xlsx (anno vuoto = non indicato) */
+const TRANI=['Pietra di Trani','Trani stone'],APRI=['Pietra di Apricena','Apricena stone'],CORTEN=['Acciaio corten','Corten steel'],
+  TWIN=['Acciaio e resti delle Torri Gemelle','Steel and remains of the Twin Towers'],
+  TWINC=['Acciaio corten e resti delle Torri Gemelle','Corten steel and remains of the Twin Towers'],NONE=['',''];
+const NOIMG=new Set();
 const WORKS=[
-  ['Volo',TRANI],['Mausoleo a Icaro',['Pietra di Trani e Volkswagen','Trani stone and Volkswagen']],['Icaro',TRANI],
-  ['Mappa stellare',TRANI],['Plagio',TRANI],['Stele',TRANI],['Testa di Icaro',TRANI],
-  ['Ultima Cena globalizzata',['Resti delle Twin Towers, New York','Twin Towers remains, New York']],
-  ['Volo',CORTEN],['Volo',CORTEN],['Volo',CORTEN],['Colonna',CORTEN],['Anello di Icaro',CORTEN],
-  ['Ascensione Volo',CORTEN],['Icaro caduto',TRANI],[['Senza titolo','Untitled'],['—','—']],
-  [['Senza titolo','Untitled'],['—','—']],['Volo',CORTEN],['Panchine Volo',TRANI]
-].map((w,i)=>({t:w[0],m:w[1],k:String(i+1),y:YEARS[i]}));
-const AR={"spagnulo": 0.6664, "6": 1.5005, "14": 0.6664, "mainolfi": 1.5005, "9": 0.6664, "12": 0.6664, "15": 1.5005, "13": 1.5005, "nagasawa": 1.5005, "staccioli": 0.6664, "trotta": 0.6664, "10": 1.5005, "5": 1.5005, "coletta": 0.6664, "19": 0.75, "18": 0.6664, "carrino": 0.6664, "1": 0.6664, "16": 0.6664, "17": 1.5005, "11": 0.6664, "7": 1.5005, "2": 0.6664, "3": 1.5005, "4": 1.5005, "8": 1.5005};
-const EXT=['Opera esterna','Guest work'];
-const OTHERS=['Mainolfi','Trotta','Nagasawa','Coletta','Spagnulo','Carrino','Staccioli']
-  .map(n=>({t:n,m:EXT,k:n.toLowerCase()}));
-WORKS.concat(OTHERS).forEach(w=>{w.img=`img/archivio/${w.k}.jpg`;w.ar=AR[w.k]||1;w.y=w.y||'0000'/* anno: segnaposto dove manca */});
+  ['Volo',TRANI,'1998'],['Mausoleo ad Icaro',['Pietra di Trani e Maggiolino Volkswagen','Trani stone and Volkswagen Beetle'],'2000'],
+  ['Icaro',APRI,'1990'],['Mappa Stellare',TRANI,'1989'],['Plagio',TRANI,'2001'],['Stele',TRANI,'1981'],['Testa di Icaro',APRI,'1992'],
+  ['Ultima Cena Globalizzata',TWIN,'2011'],['Volo',CORTEN,''],['Volo',CORTEN,''],['Volo',CORTEN,''],['Colonna Volo',CORTEN,''],
+  ['Anello',CORTEN,'1998'],['Ascensione Volo',TWIN,''],['Icaro Caduto',TRANI,'1990'],
+  ['Volo',['Pietra di Trani e acciaio','Trani stone and steel'],'1996'],
+  ['Volo',['Pietra di Trani e acciaio inox','Trani stone and stainless steel'],'1996'],
+  ['Volo',CORTEN,''],['Panchine Volo',TRANI,''],['Pentagrammi Capricci di Paganini',CORTEN,''],
+  ['Ascensione',TWINC,'2011'],['Icaro Caduto',TRANI,'1988'],
+  ['Graffito',TRANI,'1997'],['Graffito',TRANI,'1997'],['Graffito',TRANI,'1997'],
+  [['Senza titolo','Untitled'],NONE,''],['Orsa Maggiore',CORTEN,'2014'],['Anello Volo',CORTEN,''],['Volo',CORTEN,''],
+  ['Colonna Volo',CORTEN,''],['Collana',NONE,''],['Steli',TRANI,''],['Cubo pentagramma',CORTEN,'']
+].map((w,i)=>({t:w[0],m:w[1],y:w[2],k:String(i<20?i+1:i+2)}));
+const AR={"spagnulo": 0.6664, "6": 1.5005, "14": 0.6664, "mainolfi": 1.5005, "9": 0.6664, "12": 0.6664, "15": 1.5005, "13": 1.5005, "nagasawa": 1.5005, "staccioli": 0.6664, "trotta": 0.6664, "10": 1.5005, "5": 1.5005, "coletta": 0.6664, "19": 0.75, "18": 0.6664, "carrino": 0.6664, "1": 0.6664, "16": 0.6664, "17": 1.5005, "11": 0.6664, "7": 1.5005, "2": 0.6664, "3": 1.5005, "4": 1.5005, "8": 1.5005, "20": 1.3333, "22": 1.5005, "23": 0.75, "24": 1.5005, "25": 1.5005, "26": 0.6664, "27": 0.6664, "28": 0.6664, "29": 0.6664, "30": 0.6664, "31": 0.6664, "32": 0.6664, "33": 0.75, "34": 1.5054, "coletta-9": 0.6664};
+const WOOD=['Legno','Wood'];
+const OTHERS=[
+  ['Luigi Mainolfi','A guardia della natura',CORTEN,'2008','mainolfi'],['Antonio Trotta','Charles Baudelaire',TRANI,'2006','trotta'],
+  ['Hidetoshi Nagasawa','Colomba',WOOD,'','nagasawa'],['Pietro Coletta','Ritratto del cielo',CORTEN,'2007','coletta'],
+  ['Pino Spagnulo','Libro',CORTEN,'2004','spagnulo'],['Nicola Carrino','Costruttivo Modulo L',CORTEN,'1969–2006','carrino'],
+  ['Mauro Staccioli','',CORTEN,'','staccioli'],['Pietro Coletta','Miraggio',CORTEN,'2008',''],['Pietro Coletta','',WOOD,'','coletta-9']
+].map(o=>({h:esc(o[0])+(o[1]?' — '+esc(o[1]):''),t:o[0],m:o[2],y:o[3],k:o[4]}));
+WORKS.concat(OTHERS).forEach(w=>{if(w.k&&!NOIMG.has(w.k)){w.img=`img/archivio/${w.k}.jpg`;w.ar=AR[w.k]||1}});
 const EVENTS=[
- ['Giugno 2001','June 2001','Inaugurazione del Parco Scultura La Palomba e della mostra “Plagio”. Performance musicale “Esistenziale” di Loredana Paolicelli.','Opening of La Palomba Sculpture Park and the exhibition “Plagio”. Musical performance “Esistenziale” by Loredana Paolicelli.'],
- ['Giugno 2002','June 2002','Mostra “Trascrizioni”, tele di Antonio Paradiso ispirate ad “Ali di Pietra” di G. Tamborrino. Performance musicale “Ali di Pietra”, opera di Giovanni Tamborrino.','Exhibition “Trascrizioni”, canvases by Antonio Paradiso based on “Ali di Pietra” by G. Tamborrino. Musical performance “Ali di Pietra”, a work by Giovanni Tamborrino.'],
- ['Maggio 2003','May 2003','Mostra “Situazione antropologica, dall’uomo al paesaggio (1970–1980)” di Antonio Paradiso, presentata da Enrico Pedrini.','Exhibition “Situazione antropologica, dall’uomo al paesaggio (1970–1980)” by Antonio Paradiso, presented by Enrico Pedrini.'],
- ['Giugno–settembre 2004','June–September 2004','Presentazione de “La scultura italiana anni 1960–2004”. Testo di Arturo Schwarz.','Presentation of “La scultura italiana anni 1960–2004”. Text by Arturo Schwarz.'],
- ['Maggio 2006','May 2006','Evento “Quattro grandi sculture per il parco”, a cura di Arturo Schwarz. Artisti: Carrino, Paradiso, Spagnulo, Trotta.','Event “Quattro grandi sculture per il parco”, curated by Arturo Schwarz. Artists: Carrino, Paradiso, Spagnulo, Trotta.'],
- ['Maggio 2009','May 2009','Presentazione di opere e film di Fontana, Manzoni e Ponti, a cura di Nanda Vigo e della Galleria Mudima di Milano.','Presentation of works and films by Fontana, Manzoni and Ponti, curated by Nanda Vigo and Galleria Mudima, Milan.'],
- ['Giugno 2010','June 2010','Mostra sul Surrealismo e il Dada, a cura della rivista Segno Online. Performance musicale “Concerto Surrealista” di Milena Orlandi.','Exhibition on Surrealism and Dada, curated by the magazine Segno Online. Musical performance “Concerto Surrealista” by Milena Orlandi.'],
+ ['2001','2001','Inaugurazione del Parco Scultura La Palomba e della mostra “Plagio”. Performance musicale “Esistenziale” di Loredana Paolicelli.','Opening of La Palomba Sculpture Park and the exhibition “Plagio”. Musical performance “Esistenziale” by Loredana Paolicelli.'],
+ ['2002','2002','Mostra “Trascrizioni”, tele di Antonio Paradiso ispirate ad “Ali di Pietra” di G. Tamborrino. Performance musicale “Ali di Pietra”, opera di Giovanni Tamborrino.','Exhibition “Trascrizioni”, canvases by Antonio Paradiso based on “Ali di Pietra” by G. Tamborrino. Musical performance “Ali di Pietra”, a work by Giovanni Tamborrino.'],
+ ['2003','2003','Mostra “Situazione antropologica, dall’uomo al paesaggio (1970–1980)” di Antonio Paradiso, presentata da Enrico Pedrini.','Exhibition “Situazione antropologica, dall’uomo al paesaggio (1970–1980)” by Antonio Paradiso, presented by Enrico Pedrini.'],
+ ['2004','2004','Presentazione de “La scultura italiana anni 1960–2004”. Testo di Arturo Schwarz.','Presentation of “La scultura italiana anni 1960–2004”. Text by Arturo Schwarz.'],
+ ['2006','2006','Evento “Quattro grandi sculture per il parco”, a cura di Arturo Schwarz. Artisti: Carrino, Paradiso, Spagnulo, Trotta.','Event “Quattro grandi sculture per il parco”, curated by Arturo Schwarz. Artists: Carrino, Paradiso, Spagnulo, Trotta.'],
+ ['2009','2009','Presentazione di opere e film di Fontana, Manzoni e Ponti, a cura di Nanda Vigo e della Galleria Mudima di Milano.','Presentation of works and films by Fontana, Manzoni and Ponti, curated by Nanda Vigo and Galleria Mudima, Milan.'],
+ ['2010','2010','Mostra sul Surrealismo e il Dada, a cura della rivista Segno Online. Performance musicale “Concerto Surrealista” di Milena Orlandi.','Exhibition on Surrealism and Dada, curated by the magazine Segno Online. Musical performance “Concerto Surrealista” by Milena Orlandi.'],
  ['2011','2011','Concerti.','Concerts.'],
- ['Giugno 2011','June 2011','Inaugurazione della scultura “Ultima Cena Globalizzata” di Antonio Paradiso.','Unveiling of the sculpture “Ultima Cena Globalizzata” by Antonio Paradiso.'],
- ['Maggio 2012','May 2012','Presentazione del libro “Pensieri, ritratti della mente” di Antonio Paradiso, con Mario Perniola e Arturo Schwarz. Performance e installazioni di Dario Carmentano, Milena Orlandi, Amy Wedman, Loredana Paolicelli e Bruno Sinno.','Launch of the book “Pensieri, ritratti della mente” by Antonio Paradiso, presented by Mario Perniola and Arturo Schwarz. Performances and installations by Dario Carmentano, Milena Orlandi, Amy Wedman, Loredana Paolicelli and Bruno Sinno.'],
- ['Maggio 2012','May 2012','Inaugurazione delle sculture “Ascensioni dell’Ultima Cena Globalizzata” di Antonio Paradiso. Performance musicale di Alessandro Moccia: Capricci per violino solo, op. 1, di Niccolò Paganini.','Unveiling of the sculptures “Ascensioni dell’Ultima Cena Globalizzata” by Antonio Paradiso. Musical performance by Alessandro Moccia: Caprices for solo violin, Op. 1, by Niccolò Paganini.'],
+ ['2011','2011','Inaugurazione della scultura “Ultima Cena Globalizzata” di Antonio Paradiso.','Unveiling of the sculpture “Ultima Cena Globalizzata” by Antonio Paradiso.'],
+ ['2012','2012','Presentazione del libro “Pensieri, ritratti della mente” di Antonio Paradiso, con Mario Perniola e Arturo Schwarz. Performance e installazioni di Dario Carmentano, Milena Orlandi, Amy Wedman, Loredana Paolicelli e Bruno Sinno.','Launch of the book “Pensieri, ritratti della mente” by Antonio Paradiso, presented by Mario Perniola and Arturo Schwarz. Performances and installations by Dario Carmentano, Milena Orlandi, Amy Wedman, Loredana Paolicelli and Bruno Sinno.'],
+ ['2012','2012','Inaugurazione delle sculture “Ascensioni dell’Ultima Cena Globalizzata” di Antonio Paradiso. Performance musicale di Alessandro Moccia: Capricci per violino solo, op. 1, di Niccolò Paganini.','Unveiling of the sculptures “Ascensioni dell’Ultima Cena Globalizzata” by Antonio Paradiso. Musical performance by Alessandro Moccia: Caprices for solo violin, Op. 1, by Niccolò Paganini.'],
  ['2014','2014','Mostra dell’artista Dario Carmentano.','Exhibition by the artist Dario Carmentano.'],
- ['Maggio 2015','May 2015','Mostra fotografica “Ritratto del Sahara” di Antonio Paradiso, sul deserto del Sahara e sulle culture umane che ha plasmato. Performance e concerto “Sciav antropologica” per arpa sola di Giuliana De Donno.','Photography exhibition “Ritratto del Sahara” by Antonio Paradiso, on the Sahara desert and the human cultures it has shaped. Performance and concert “Sciav antropologica” for solo harp by Giuliana De Donno.'],
- ['Luglio 2015','July 2015','Mostra “Grillico” di Gaetano Grillo. Musica originale per pianoforte “Oceano” eseguita da Loredana Paolicelli.','Exhibition “Grillico” by Gaetano Grillo. Original piano music “Oceano” performed by Loredana Paolicelli.'],
- ['Maggio 2016','May 2016','Mostra “Volo luminoso” di Antonio Paradiso. Lettura delle “Catilinarie” di Cicerone a cura dell’attore Enrico Greco.','Exhibition “Volo luminoso” by Antonio Paradiso. Performance of Cicero’s “Catilinarian Orations” by the stage actor Enrico Greco.'],
- ['Giugno 2016','June 2016','Mostra “Chora” di un gruppo di artisti lucani.','Exhibition “Chora” by a group of artists from Basilicata.'],
- ['Giugno 2016','June 2016','Mostra “Il ritratto” di Gianni Perillo. Performance “Una canzone del Millecinquecento” cantata da Milena Orlandi.','Exhibition “Il ritratto” by Gianni Perillo. Performance “Una canzone del Millecinquecento” sung by Milena Orlandi.'],
- ['Maggio 2017','May 2017','Mostra fotografica “Ritratto del Sahara n. 2 – 1971–1991” di Antonio Paradiso.','Photography exhibition “Ritratto del Sahara n. 2 – 1971–1991” by Antonio Paradiso.'],
+ ['2015','2015','Mostra fotografica “Ritratto del Sahara” di Antonio Paradiso, sul deserto del Sahara e sulle culture umane che ha plasmato. Performance e concerto “Sciav antropologica” per arpa sola di Giuliana De Donno.','Photography exhibition “Ritratto del Sahara” by Antonio Paradiso, on the Sahara desert and the human cultures it has shaped. Performance and concert “Sciav antropologica” for solo harp by Giuliana De Donno.'],
+ ['2015','2015','Mostra “Grillico” di Gaetano Grillo. Musica originale per pianoforte “Oceano” eseguita da Loredana Paolicelli.','Exhibition “Grillico” by Gaetano Grillo. Original piano music “Oceano” performed by Loredana Paolicelli.'],
+ ['2016','2016','Mostra “Volo luminoso” di Antonio Paradiso. Lettura delle “Catilinarie” di Cicerone a cura dell’attore Enrico Greco.','Exhibition “Volo luminoso” by Antonio Paradiso. Performance of Cicero’s “Catilinarian Orations” by the stage actor Enrico Greco.'],
+ ['2016','2016','Mostra “Chora” di un gruppo di artisti lucani.','Exhibition “Chora” by a group of artists from Basilicata.'],
+ ['2016','2016','Mostra “Il ritratto” di Gianni Perillo. Performance “Una canzone del Millecinquecento” cantata da Milena Orlandi.','Exhibition “Il ritratto” by Gianni Perillo. Performance “Una canzone del Millecinquecento” sung by Milena Orlandi.'],
+ ['2017','2017','Mostra fotografica “Ritratto del Sahara n. 2 – 1971–1991” di Antonio Paradiso.','Photography exhibition “Ritratto del Sahara n. 2 – 1971–1991” by Antonio Paradiso.'],
  ['2017','2017','Performance “Ali di Pietra II, mappe geosoniche dei voli” di Giovanni Tamborrino e Giuseppe Salatino.','Performance “Ali di Pietra II, mappe geosoniche dei voli” by Giovanni Tamborrino and Giuseppe Salatino.'],
  ['2019','2019','Mostre durante tutto l’anno, organizzate da Matera Capitale Europea della Cultura 2019.','Exhibitions throughout the year, organised by Matera European Capital of Culture 2019.'],
- ['Giugno 2020','June 2020','Celebrazione dei 20 anni del parco: inaugurazione della scultura “Orsa Maggiore” di Antonio Paradiso, mostra e proiezione di materiale commemorativo, visite guidate con il FAI Basilicata, proiezione del video “Palomba Ascending” di Clarissa Lapolla e performance del fisarmonicista Alessio Giove.','Celebration of the park’s 20th anniversary: unveiling of the sculpture “Orsa Maggiore” by Antonio Paradiso, exhibition and screening of commemorative material, guided tours with FAI Basilicata, screening of the video “Palomba Ascending” by Clarissa Lapolla and a performance by accordionist Alessio Giove.'],
- ['Settembre 2021','September 2021','Performance di danza contemporanea “La Palomba Ascending”, a vent’anni dall’11 settembre, organizzata da Island Moving Company e Breathing Art Company.','Contemporary dance performance “La Palomba Ascending”, marking 20 years since 9/11, organised by Island Moving Company and Breathing Art Company.']
+ ['2021','2021','Performance di danza contemporanea “La Palomba Ascending”, a vent’anni dall’11 settembre, organizzata da Island Moving Company e Breathing Art Company.','Contemporary dance performance “La Palomba Ascending”, marking 20 years since 9/11, organised by Island Moving Company and Breathing Art Company.'],
+ ['2022','2022','Evento celebrativo per i 20 anni del Parco Scultura: inaugurazione e presentazione della scultura “Orsa Maggiore” di Antonio Paradiso, esposizione e proiezione di materiale celebrativo, visite guidate in collaborazione con il FAI Basilicata, proiezione del video “Palomba Ascending” di Clarissa Lapolla ed esibizione musicale del fisarmonicista Alessio Giove.','Celebration of the 20th anniversary of the Sculpture Park: unveiling and presentation of the sculpture “Orsa Maggiore” by Antonio Paradiso, exhibition and screening of commemorative material, guided tours in collaboration with FAI Basilicata, screening of the video “Palomba Ascending” by Clarissa Lapolla and a performance by accordionist Alessio Giove.'],
+ ['2025','2025','Riprese RAI per una puntata della serie televisiva “Imma Tataranni”.','RAI filming for an episode of the TV series “Imma Tataranni”.'],
+ ['2025','2025','Concerto elettroacustico per la presentazione di APS NEA, associazione per la promozione e la diffusione della musica sperimentale.','Electroacoustic concert for the launch of APS NEA, an association that promotes and spreads experimental music.'],
+ ['2026','2026','Evento e performance teatrale del Dutch Art Institute, COOP study group The Salt of the Earth: “Summoning Water from Stone: Words to be Passed On”.','Event and theatre performance by the Dutch Art Institute, COOP study group The Salt of the Earth: “Summoning Water from Stone: Words to be Passed On”.'],
+ ['2026','2026','Cena di gala e performance musicale della società WeDo.','Gala dinner and musical performance by the company WeDo.']
 ].map(e=>({t:[e[0],e[1]],m:[e[2],e[3]]}));
 const SERV=[
   ['Eventi privati e aziendali','Private & Corporate Events','Celebrazioni ed eventi privati in un contesto unico.','Celebrations and private gatherings in a unique setting.',
@@ -539,18 +568,19 @@ const SERV=[
 ];
 
 /* ---------- render ---------- */
+const CHV='<svg viewBox="0 0 6 10" fill="none" aria-hidden="true"><path d="M.5.5 5 5 .5 9.5" stroke="currentColor"/></svg>';
 const rowHTML=(r,i)=>{
-  const t=Array.isArray(r.t)?bi(r.t[0],r.t[1]):esc(r.t);
+  const t=r.h?r.h:Array.isArray(r.t)?bi(r.t[0],r.t[1]):esc(r.t);
   return `<div class="row"${r.img?` data-img tabindex="0" role="button" aria-expanded="false"`:''}>`+
     `<div class="tw"><span class="tile"></span></div>`+
-    `<span>${pad(i+1)}</span><span>${t}</span><span class="m">${bi(r.m[0],r.m[1])}</span>`+(r.y?`<span class="yr">${esc(r.y)}</span>`:'')+
+    `<span>${pad(i+1)}</span><span>${t}</span><span class="m">${bi(r.m[0],r.m[1])}</span>`+('y' in r?`<span class="yr">${esc(r.y)}</span><span class="cv">${r.img?CHV:''}</span>`:'')+
     (r.img?`<div class="thw"><div class="th" style="width:${Math.round(142*r.ar)}px;--ar:${r.ar}"><img src="${esc(r.img)}" alt="" loading="lazy"></div></div>`:'')+
   `</div>`;
 };
 $('#works').innerHTML=WORKS.map(rowHTML).join('');
 $('#others').innerHTML=OTHERS.map(rowHTML).join('');
 $('#events').innerHTML=EVENTS.map(rowHTML).join('');
-const galHTML=list=>list.map(w=>`<figure style="aspect-ratio:${w.ar}"><img src="${esc(w.img)}" alt="${esc(Array.isArray(w.t)?w.t[0]:w.t)}" loading="lazy"></figure>`).join('');
+const galHTML=list=>list.filter(w=>w.img).map(w=>`<figure style="aspect-ratio:${w.ar}"><img src="${esc(w.img)}" alt="${esc(Array.isArray(w.t)?w.t[0]:w.t)}" loading="lazy"></figure>`).join('');
 $('#gal1').innerHTML=galHTML(WORKS);$('#gal2').innerHTML=galHTML(OTHERS);
 /* gallery progress bar: shows position, drag or click to move */
 $$('.gbar').forEach(bar=>{
@@ -656,6 +686,7 @@ function placeBird(){
   bird.style.transform=dy?`translateY(${dy}px)`:'';
 }
 addEventListener('scroll',placeBird,{passive:true});
+$('.bird').addEventListener('click',e=>{if(location.hash==='#home'||!location.hash){e.preventDefault();scrollTo({top:0,behavior:'smooth'})}});
 addEventListener('resize',placeBird);
 addEventListener('load',placeBird);
 $$('img').forEach(im=>im.addEventListener('load',placeBird,{once:true}));
