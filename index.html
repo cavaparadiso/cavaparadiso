@@ -502,23 +502,23 @@ const NOIMG=new Set();
 const WORKS=[
   ['Volo',TRANI,'1998'],['Mausoleo ad Icaro',['Pietra di Trani e Maggiolino Volkswagen','Trani stone and Volkswagen Beetle'],'2000'],
   ['Icaro',APRI,'1990'],['Mappa Stellare',TRANI,'1989'],['Plagio',TRANI,'2001'],['Stele',TRANI,'1981'],['Testa di Icaro',APRI,'1992'],
-  ['Ultima Cena Globalizzata',TWIN,'2011'],['Volo',CORTEN,''],['Volo',CORTEN,''],['Volo',CORTEN,''],['Colonna Volo',CORTEN,''],
-  ['Anello',CORTEN,'1998'],['Ascensione Volo',TWIN,''],['Icaro Caduto',TRANI,'1990'],
+  ['Ultima Cena Globalizzata',TWIN,'2011'],['Volo',CORTEN,'2006'],['Volo',['Acciaio','Steel'],'1989'],['Volo',CORTEN,'2008'],['Colonna',['Acciaio','Steel'],'2006'],
+  ['Anello',CORTEN,'1998'],['Ascensione Volo',TWIN,'2011'],['Icaro Caduto',TRANI,'1990'],
   ['Volo',['Pietra di Trani e acciaio','Trani stone and steel'],'1996'],
   ['Volo',['Pietra di Trani e acciaio inox','Trani stone and stainless steel'],'1996'],
-  ['Volo',CORTEN,''],['Panchine Volo',TRANI,''],['Pentagrammi Capricci di Paganini',CORTEN,''],
+  ['Volo',CORTEN,''],['Volo',TRANI,'1988'],['Pentagrammi Capricci di Paganini',CORTEN,''],
   ['Ascensione',TWINC,'2011'],['Icaro Caduto',TRANI,'1988'],
   ['Graffito',TRANI,'1997'],['Graffito',TRANI,'1997'],['Graffito',TRANI,'1997'],
-  [['Senza titolo','Untitled'],NONE,''],['Orsa Maggiore',CORTEN,'2014'],['Anello Volo',CORTEN,''],['Volo',CORTEN,''],
-  ['Colonna Volo',CORTEN,''],['Collana',NONE,''],['Steli',TRANI,''],['Cubo pentagramma',CORTEN,'']
+  ['Spaghetti globalizzati',['Acciaio','Steel'],'2006'],['Orsa Maggiore',CORTEN,'2014'],['Corona',CORTEN,'2006'],['Volo',CORTEN,'2006'],
+  ['Colonna',CORTEN,'2008'],['Girocollo',['Pietra e catena','Stone and chain'],'1968'],['Stele',['Pietra di Serizzo','Serizzo stone'],'1981'],['Cubo pentagramma',CORTEN,'']
 ].map((w,i)=>({t:w[0],m:w[1],y:w[2],k:String(i<20?i+1:i+2)}));
 const AR={"spagnulo": 0.6664, "6": 1.5005, "14": 0.6664, "mainolfi": 1.5005, "9": 0.6664, "12": 0.6664, "15": 1.5005, "13": 1.5005, "nagasawa": 1.5005, "staccioli": 0.6664, "trotta": 0.6664, "10": 1.5005, "5": 1.5005, "coletta": 0.6664, "19": 0.75, "18": 0.6664, "carrino": 0.6664, "1": 0.6664, "16": 0.6664, "17": 1.5005, "11": 0.6664, "7": 1.5005, "2": 0.6664, "3": 1.5005, "4": 1.5005, "8": 1.5005, "20": 1.3333, "22": 1.5005, "23": 0.75, "24": 1.5005, "25": 1.5005, "26": 0.6664, "27": 0.6664, "28": 0.6664, "29": 0.6664, "30": 0.6664, "31": 0.6664, "32": 0.6664, "33": 0.75, "34": 1.5054, "coletta-9": 0.6664};
 const WOOD=['Legno','Wood'];
 const OTHERS=[
   ['Luigi Mainolfi','A guardia della natura',CORTEN,'2008','mainolfi'],['Antonio Trotta','Charles Baudelaire',TRANI,'2006','trotta'],
-  ['Hidetoshi Nagasawa','Colomba',WOOD,'','nagasawa'],['Pietro Coletta','Ritratto del cielo',CORTEN,'2007','coletta'],
+  ['Hidetoshi Nagasawa','Ombra che scende',WOOD,'2004','nagasawa'],['Pietro Coletta','Ritratto del cielo',CORTEN,'2007','coletta'],
   ['Pino Spagnulo','Libro',CORTEN,'2004','spagnulo'],['Nicola Carrino','Costruttivo Modulo L',CORTEN,'1969–2006','carrino'],
-  ['Mauro Staccioli','',CORTEN,'','staccioli'],['Pietro Coletta','Miraggio',CORTEN,'2008',''],['Pietro Coletta','',WOOD,'','coletta-9']
+  ['Mauro Staccioli','Palomba',CORTEN,'2006','staccioli'],['Pietro Coletta','Miraggio',CORTEN,'2008',''],['Pietro Coletta','Phanein',WOOD,'2004','coletta-9']
 ].map(o=>({h:esc(o[0])+(o[1]?' — '+esc(o[1]):''),t:o[0],m:o[2],y:o[3],k:o[4]}));
 WORKS.concat(OTHERS).forEach(w=>{if(w.k&&!NOIMG.has(w.k)){w.img=`img/archivio/${w.k}.jpg`;w.ar=AR[w.k]||1}});
 const EVENTS=[
