@@ -166,7 +166,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
   #p-home>*{order:3}
   #p-home>.hero{order:1;margin-top:0}
   #p-home>.hero .cap{display:none}
-  #p-home>.lead{order:2;margin-top:40px}
+  html.flip #p-home>.lead,#p-home>.lead{order:2;margin-top:40px}
 }
 </style>
 <main>
@@ -227,7 +227,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
 
   <figure class="full mt140">
     <div class="ph"><img src="img/home-08.jpg" srcset="img/home-08-m.jpg 1200w, img/home-08.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Mausoleo ad Icaro, scultura con un’automobile incastonata nella pietra" loading="lazy"></div>
-    <figcaption class="cap"><span class="n"><b class="nd">08</b><b class="nm">07</b></span><span class="t">Mausoleo ad Icaro 2000 <i lang="it">Pietra di Trani e Maggiolino Volkswagen</i><i lang="en">Trani stone and Volkswagen Beetle</i></span></figcaption>
+    <figcaption class="cap brk"><span class="n"><b class="nd">08</b><b class="nm">07</b></span><span class="t">Mausoleo ad Icaro 2000 <i lang="it">Pietra di Trani e Maggiolino Volkswagen</i><i lang="en">Trani stone and Volkswagen Beetle</i></span></figcaption>
   </figure>
 
   <figure class="mt140">
@@ -368,7 +368,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
   .row.act .cv svg{transform:rotate(90deg)}
   .tw{display:none}
 }
-@media (max-width:767px){.cap.brk .t i{display:block}.row{grid-template-columns:38px minmax(0,1fr) minmax(0,1fr) 44px 14px}.row .m{text-align:right}.rows.ev .row{grid-template-columns:38px minmax(0,1fr)}}
+@media (max-width:767px){.cap.brk .t i{display:block}.row{grid-template-columns:38px minmax(0,1fr) minmax(0,1fr) 44px 14px}.row .m{text-align:right}.rows.ev .row .m{text-align:left}.rows.ev .row{grid-template-columns:38px minmax(0,1fr)}}
 .ar-lbl1{margin-top:70px}.ar-lbl2{margin-top:120px}
 .gal{display:flex;gap:2px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:0;scrollbar-width:none;margin-top:60px;user-select:none}
 .gal::-webkit-scrollbar{display:none}
@@ -480,10 +480,10 @@ html.flip #p-home>.hero+*{margin-top:60px}
   #p-contatti .ct{gap:40px}
   #p-contatti .ctimg{margin-top:40px}
   /* homepage: 20px under the header, photo, 40, text, 40, then 80 between blocks */
-  #p-home{padding-top:60px}
+  html.flip #p-home,#p-home{padding-top:60px}
   #p-home>.lead{margin-top:40px}
   #p-home>.hero.hero{margin-top:0}
-  #p-home>.hero+*{margin-top:40px}
+  html.flip #p-home>.hero+*,#p-home>.hero+*{margin-top:40px}
 }
 </style>
 <script>
