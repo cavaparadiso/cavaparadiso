@@ -212,7 +212,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
 
   <figure class="full mt140">
     <div class="ph"><img style="--op:50% 72%" src="img/home-06-volo-corten.jpg" srcset="img/home-06-volo-corten-m.jpg 1200w, img/home-06-volo-corten.jpg 1365w" sizes="(max-width:767px) 103vw, 100vw" alt="Scultura in acciaio corten contro le pareti della cava" loading="lazy"></div>
-    <figcaption class="cap"><span class="n"><b class="nd">06</b><b class="nm">05</b></span><span class="t">Volo <i lang="it">Acciaio Corten</i><i lang="en">Corten steel</i></span></figcaption>
+    <figcaption class="cap"><span class="n"><b class="nd">06</b><b class="nm">05</b></span><span class="t">Volo 2008 <i lang="it">Acciaio Corten</i><i lang="en">Corten steel</i></span></figcaption>
   </figure>
 
   <figure class="mt140">
@@ -245,7 +245,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
 .duo .ph{flex:1;aspect-ratio:354/458}
 .wide.low .ph{aspect-ratio:1440/800}
 .wide.low img{object-position:center bottom}
-.trio{display:flex;gap:10px;width:calc(47.29% + 20px);margin-left:var(--pad)}
+.trio{display:flex;gap:10px;width:calc(63.06% + 30px);margin-left:var(--pad)}
 .or-g1{margin-top:80px}.or-g2{margin-top:60px}
 .trio .ph{flex:1;aspect-ratio:227/311;background:#111}
 @media (max-width:767px){
@@ -253,7 +253,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
 
   .wide.low .ph{aspect-ratio:390/600}
   .or-g1,.or-g2{margin-top:80px}
-  #p-origini .trio{width:100%;margin-left:0;gap:6px}
+  #p-origini .trio{width:100%;margin-left:0;display:grid;grid-template-columns:1fr 1fr;gap:9px 8.6px}
   .or-last img{inset:auto;left:-83.09%;top:-8.82%;width:266.18%;height:115.32%;object-fit:cover}
 }
 </style>
@@ -277,6 +277,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
     <div class="ph"><img src="img/origini-cecilia-1.jpg" alt="Cecilia Paradiso da bambina in montagna" loading="lazy"></div>
     <div class="ph"><img src="img/origini-cecilia-2.jpg" alt="Antonio e Cecilia Paradiso davanti a un lago" loading="lazy"></div>
     <div class="ph"><img src="img/origini-cecilia-3.jpg" alt="Cecilia sulle spalle del padre" loading="lazy"></div>
+    <div class="ph"><img src="img/origini-cecilia-4.jpg" alt="Cecilia sulle spalle di Antonio Paradiso con la madre" loading="lazy"></div>
   </div>
 
   <figure class="full or-g2 or-last">
@@ -345,7 +346,7 @@ html.flip #p-home>.hero+*{margin-top:60px}
 .tw{position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
 .rows.ev .tw{display:none}
 .tile{position:absolute;inset:0;background:rgba(0,0,0,.05);transform:translateY(-100%);transition:transform .5s var(--e)}
-.thw{position:absolute;left:52.132%;bottom:calc(100% - 31px);height:142px;pointer-events:none;z-index:5}
+.thw{position:absolute;left:52.132%;bottom:calc(100% - 31px);height:165px;pointer-events:none;z-index:5}
 .th{width:100%;height:100%;overflow:hidden;opacity:0;transform:scale(.9);clip-path:inset(0 0 60% 0);transition:clip-path .75s var(--e),opacity .55s var(--e),transform .75s var(--e);background:#eee}
 .th img{transform:scale(1.08);transition:transform 1s var(--e)}
 .row.hov{z-index:10}
@@ -550,6 +551,9 @@ const EVENTS=[
  ['2026','2026','Cena di gala e performance musicale della società WeDo.','Gala dinner and musical performance by the company WeDo.']
 ].map(e=>({t:[e[0],e[1]],m:[e[2],e[3]]}));
 const SERV=[
+  ['Visite guidate e percorsi personalizzati','Guided tours and personalized itineraries','Alla scoperta del parco, della cava e delle opere di Antonio Paradiso.','Discover the park, the quarry and the works of Antonio Paradiso.',
+   'Percorsi alla scoperta del Parco Scultura La Palomba, della storia dell’antica cava e delle opere di Antonio Paradiso. Visite guidate e tour su misura per approfondire il patrimonio artistico e culturale del luogo, attraverso racconti, opere e curiosità legate alla sua storia.',
+   'Discover La Palomba Sculpture Park, the history of the former quarry, and the works of Antonio Paradiso through guided tours and tailor-made itineraries. Each visit offers an opportunity to explore the site’s artistic and cultural heritage through stories, artworks, and insights into its history.'],
   ['Eventi privati e aziendali','Private & Corporate Events','Celebrazioni ed eventi privati in un contesto unico.','Celebrations and private gatherings in a unique setting.',
    'Dagli eventi privati ai convegni, Cava Paradiso offre una cornice indimenticabile fatta di pareti di tufo, cielo aperto e sculture monumentali. Gli eventi possono svolgersi all’aperto o nella sala coperta di 1.200 m², e ogni occasione viene progettata insieme agli organizzatori nel rispetto dello spirito del luogo.',
    'From private events to conventions, Cava Paradiso offers an unforgettable backdrop of tuff walls, open sky and monumental sculptures. Events can be held outdoors or in the 1,200 m² covered hall, and each one is planned together with the organisers in keeping with the spirit of the place.'],
@@ -574,7 +578,7 @@ const rowHTML=(r,i)=>{
   return `<div class="row"${r.img?` data-img tabindex="0" role="button" aria-expanded="false"`:''}>`+
     `<div class="tw"><span class="tile"></span></div>`+
     `<span>${pad(i+1)}</span><span>${t}</span><span class="m">${bi(r.m[0],r.m[1])}</span>`+('y' in r?`<span class="yr">${esc(r.y)}</span><span class="cv">${r.img?CHV:''}</span>`:'')+
-    (r.img?`<div class="thw"><div class="th" style="width:${Math.round(142*r.ar)}px;--ar:${r.ar}"><img src="${esc(r.img)}" alt="" loading="lazy"></div></div>`:'')+
+    (r.img?`<div class="thw"><div class="th" style="width:${Math.round(165*r.ar)}px;--ar:${r.ar}"><img src="${esc(r.img)}" alt="" loading="lazy"></div></div>`:'')+
   `</div>`;
 };
 $('#works').innerHTML=WORKS.map(rowHTML).join('');
@@ -607,7 +611,7 @@ $$('.gal').forEach(g=>{
   g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const f=g.querySelector('figure');g.scrollBy({left:(e.key==='ArrowRight'?1:-1)*(f?f.offsetWidth+2:300),behavior:'smooth'})}});
 });
 const chev='<svg viewBox="0 0 6 10" fill="none"><path d="M.5.5 5 5 .5 9.5" stroke="currentColor"/></svg>';
-const ORDER=[2,3,4,0,1];
+const ORDER=[3,4,5,1,2,0];
 $('#acc').innerHTML=ORDER.map(i=>SERV[i]).map((s,i)=>`<div class="acc-i">`+
   `<button class="acc-h" aria-expanded="false"><span class="tt">${bi(s[0],s[1])}</span><span class="st">${bi(s[2],s[3])}</span><span class="ch">${chev}</span></button>`+
   `<div class="acc-b"><div><p>${bi(s[4],s[5])}</p></div></div></div>`).join('');
